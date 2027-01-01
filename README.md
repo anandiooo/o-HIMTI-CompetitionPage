@@ -1,3 +1,24 @@
+# HIMTI Competition Page
+
+A responsive landing page for a HIMTI competition event, with UI/UX Design and Competitive Programming sections. Made as a HIMTI project-based learning (PBL) task.
+
+> This is a layout exercise, so some of the text is still placeholder.
+
+## Tech stack
+
+HTML, Tailwind CSS, and JavaScript. There's no build step: just open `index.html` in a browser.
+
+## Project structure
+
+```text
+index.html    Page content
+styles.css    Custom styles
+scripts.js    Mobile menu and animations
+public/       Logos and illustrations
+```
+
+---
+
 # HIMTI Competition Layout Documentation
 
 ## HTML Tags
